@@ -1,0 +1,264 @@
+#fundo{
+  width:360px;
+  height:600px;
+  background:black;
+  margin:10px;
+  display:flex;
+  flex-direction: column;
+}
+
+#linha1{
+  flex-direction:row;
+  display:flex;
+}
+#visor1{
+  justify-content:center;
+  align-itens:center;
+  margin:30px;
+  width:300px;
+  height:40px;
+  background:aquamarine;
+}
+#visor2{
+  width:300px;
+  height:60px;
+  margin:30px;
+  margin-top:-30px;
+  background-color:MediumAquamarine;
+}
+
+#btn7{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+
+#btn8{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btn9{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btndiv{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+
+
+
+#linha2{
+  flex-direction:row;
+    display:flex;
+}
+#btn9{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btn4{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btn5{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btn6{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btnm{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+
+#linha3{
+  flex-direction:row;
+  display:flex;
+}
+#btn1{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btn2{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btn3{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btnmenos{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#linha4{
+  flex-direction:row;
+  display:flex;
+}
+#btnC{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btn0{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btni{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btna{
+  width:70px;
+  height:80px;
+  background-color:#1C1C1C;
+  margin:10px;
+  text-align:center;
+  margin-top:10px;
+  font-size:65px;
+  color:white;
+}
+#btn7:hover{
+  background-color:MediumAquamarine;
+}
+#btn8:hover{
+  background-color:MediumAquamarine;
+}
+#btn9:hover{
+  background-color:MediumAquamarine;
+}
+#btndiv:hover{
+  background-color:MediumAquamarine;
+}
+#btn4:hover{
+  background-color:MediumAquamarine;
+}
+#btn5:hover{
+  background-color:MediumAquamarine;
+}
+#btn6:hover{
+  background-color:MediumAquamarine;
+}
+#btnm:hover{
+  background-color:MediumAquamarine;
+}
+#btn1:hover{
+  background-color:MediumAquamarine;
+}
+#btn2:hover{
+  background-color:MediumAquamarine;
+}
+#btn3:hover{
+  background-color:MediumAquamarine;
+}
+#btn-:hover{
+  background-color:MediumAquamarine;
+}
+#btnC:hover{
+  background-color:MediumAquamarine;
+}
+#btn0:hover{
+  background-color:MediumAquamarine;
+}
+#btni:hover{
+  background-color:MediumAquamarine;
+}
+#btna:hover{
+  background-color:MediumAquamarine;
+}
